@@ -1,0 +1,254 @@
+
+[2025-06-19T19:40:32.445Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - florencia.micieli@atlas.red
+   - alberto.ortiz@atlas.red
+   - Augusto Vidal
+   - María García
+   - Juan Pérez
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Does not contain a valid address.",
+      "field": "personalizations.0.to.0.email",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.personalizations.to"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-06-23T16:17:33.383Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - matias.martinucci@atlas.red
+→ Detalle: {
+  "errors": [
+    {
+      "message": "The template_id must be a valid GUID, you provided 'd-f4933120fa574ea0ba3f7c056069afd5 '.",
+      "field": "template_id",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.template_id"
+    },
+    {
+      "message": "The subject is required. You can get around this requirement if you use a template with a subject defined or if every personalization has a subject defined.",
+      "field": "subject",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.subject"
+    },
+    {
+      "message": "Unless a valid template_id is provided, the content parameter is required. There must be at least one defined content block. We typically suggest both text/plain and text/html blocks are included, but only one block is required.",
+      "field": "content",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.content"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-06-23T19:33:10.480Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - alberto.ortiz-quiles@atlas.red
+   - matias.martinucci@atlas.red
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Each email address in the personalization block should be unique between to, cc, and bcc. We found the first duplicate instance of [alberto.ortiz-quiles@atlas.red] in the personalizations.0.cc field.",
+      "field": "personalizations.0",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.recipient-errors"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-06-26T14:46:10.407Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - matias.martinucci@atlas.red
+→ Detalle: {
+  "errors": [
+    {
+      "message": "The template_id must be a valid GUID, you provided '1efaa2751d9943cfa590c7887072269e'.",
+      "field": "template_id",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.template_id"
+    },
+    {
+      "message": "The subject is required. You can get around this requirement if you use a template with a subject defined or if every personalization has a subject defined.",
+      "field": "subject",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.subject"
+    },
+    {
+      "message": "Unless a valid template_id is provided, the content parameter is required. There must be at least one defined content block. We typically suggest both text/plain and text/html blocks are included, but only one block is required.",
+      "field": "content",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.content"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-07-15T17:58:43.244Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - alberto.ortiz-quiles@atlas.red
+   - florencia.micieli@atlas.red
+   - vidalaugusto47@gmail.com
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Each email address in the personalization block should be unique between to, cc, and bcc. We found the first duplicate instance of [alberto.ortiz-quiles@atlas.red] in the personalizations.0.cc field.",
+      "field": "personalizations.0",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.recipient-errors"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-07-15T18:06:19.111Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - alberto.ortiz-quiles@atlas.red
+   - florencia.micieli@atlas.red
+   - vidalaugusto47@gmail.com
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Each email address in the personalization block should be unique between to, cc, and bcc. We found the first duplicate instance of [alberto.ortiz-quiles@atlas.red] in the personalizations.0.cc field.",
+      "field": "personalizations.0",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.recipient-errors"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-07-15T18:20:05.308Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - alberto.ortiz-quiles@atlas.red
+   - florencia.micieli@atlas.red
+   - vidalaugusto47@gmail.com
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Each email address in the personalization block should be unique between to, cc, and bcc. We found the first duplicate instance of [alberto.ortiz-quiles@atlas.red] in the personalizations.0.cc field.",
+      "field": "personalizations.0",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.recipient-errors"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-07-15T18:37:50.305Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - alberto.ortiz-quiles@atlas.red
+   - florencia.micieli@atlas.red
+   - vidalaugusto47@gmail.com
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Each email address in the personalization block should be unique between to, cc, and bcc. We found the first duplicate instance of [alberto.ortiz-quiles@atlas.red] in the personalizations.0.cc field.",
+      "field": "personalizations.0",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.recipient-errors"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-07-15T18:38:54.832Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - alberto.ortiz-quiles@atlas.red
+   - florencia.micieli@atlas.red
+   - vidalaugusto47@gmail.com
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Each email address in the personalization block should be unique between to, cc, and bcc. We found the first duplicate instance of [alberto.ortiz-quiles@atlas.red] in the personalizations.0.cc field.",
+      "field": "personalizations.0",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.recipient-errors"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-07-15T18:40:02.129Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - alberto.ortiz-quiles@atlas.red
+   - florencia.micieli@atlas.red
+   - vidalaugusto47@gmail.com
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Each email address in the personalization block should be unique between to, cc, and bcc. We found the first duplicate instance of [alberto.ortiz-quiles@atlas.red] in the personalizations.0.cc field.",
+      "field": "personalizations.0",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.recipient-errors"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-07-15T18:44:00.038Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - alberto.ortiz-quiles@atlas.red
+→ Detalle: {
+  "errors": [
+    {
+      "message": "Each email address in the personalization block should be unique between to, cc, and bcc. We found the first duplicate instance of [alberto.ortiz-quiles@atlas.red] in the personalizations.0.cc field.",
+      "field": "personalizations.0",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.recipient-errors"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-08-06T16:03:08.733Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+   - sofia.lancuba@atlas.red
+   - sofia.orrego@atlas.red
+   - vidalaugusto47@gmail.com
+   - sofia.lancuba@gmail.com
+→ Detalle: {
+  "errors": [
+    {
+      "message": "The template_id must be a valid GUID, you provided 'd-20c0f03f0f114ddab38412b03b6b1002 '.",
+      "field": "template_id",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.template_id"
+    },
+    {
+      "message": "The subject is required. You can get around this requirement if you use a template with a subject defined or if every personalization has a subject defined.",
+      "field": "subject",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.subject"
+    },
+    {
+      "message": "Unless a valid template_id is provided, the content parameter is required. There must be at least one defined content block. We typically suggest both text/plain and text/html blocks are included, but only one block is required.",
+      "field": "content",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.content"
+    }
+  ]
+}
+------------------------------------------------------------
+
+[2025-08-18T13:43:49.184Z] ❌ Error en batch #1
+→ Contactos:
+   - augusto.vidal@atlas.red
+→ Detalle: {
+  "errors": [
+    {
+      "message": "The template_id must be a valid GUID, you provided 'd-5207356d33bc4ce48f61c29ac9923a8f '.",
+      "field": "template_id",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.template_id"
+    },
+    {
+      "message": "The subject is required. You can get around this requirement if you use a template with a subject defined or if every personalization has a subject defined.",
+      "field": "subject",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.subject"
+    },
+    {
+      "message": "Unless a valid template_id is provided, the content parameter is required. There must be at least one defined content block. We typically suggest both text/plain and text/html blocks are included, but only one block is required.",
+      "field": "content",
+      "help": "http://sendgrid.com/docs/API_Reference/Web_API_v3/Mail/errors.html#message.content"
+    }
+  ]
+}
+------------------------------------------------------------

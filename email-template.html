@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Email RED ATLAS</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff !important;
+        font-family: Arial, sans-serif;
+        color: #111;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff !important;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .header {
+        text-align: center;
+        padding: 30px 20px;
+        background-color: #e6e6e6;
+      }
+      .header img {
+        max-width: 200px;
+        height: auto;
+      }
+      .body-content {
+        padding: 30px 20px;
+        font-size: 16px;
+        line-height: 1.6;
+        color: #333;
+      }
+      .footer {
+        background-color: #e6e6e6;
+        text-align: center;
+        padding: 10px;
+        font-size: 13px;
+        color: #171717;
+      }
+      .social-icons a {
+        margin: 0 8px;
+        display: inline-block;
+      }
+      .social-icons svg {
+        width: 28px;
+        height: 28px;
+        vertical-align: middle;
+      }
+      .highlight {
+        background-color: #f0f8ff;
+        padding: 15px;
+        border-left: 4px solid #2196F3;
+        margin: 20px 0;
+      }
+      .cta-button {
+        display: inline-block;
+        padding: 12px 25px;
+        background-color: #2196F3;
+        color: white !important;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+        margin: 15px 0;
+      }
+      .feature-list {
+        margin: 15px 0;
+        padding-left: 0;
+      }
+      .feature-list li {
+        list-style: none;
+        padding: 5px 0;
+        position: relative;
+        padding-left: 25px;
+      }
+      .feature-list li:before {
+        content: "✓";
+        color: #2196F3;
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+      }
+    </style>
+  </head>
+  <body style="background-color: #f4f4f4">
+    <div class="container">
+      <!-- HEADER -->
+      <div class="header">
+        <img
+          src="https://atlas.red/assets/Logo2-CZP9L_uV.png"
+          alt="RED ATLAS Logo"
+        />
+      </div>
+
+      <!-- BODY DINÁMICO -->
+      <div class="body-content">
+        <p><strong>¡Hola {{name}}!</strong></p>
+        
+        <p>
+          Nos complace presentarte <strong>RED ATLAS</strong>, la herramienta más avanzada y confiable para el mercado inmobiliario de Puerto Rico.
+        </p>
+
+        <div class="highlight">
+          <p style="margin: 0;"><strong>🏠 ¿Buscás tu hogar ideal en la Isla del Encanto?</strong></p>
+          <p style="margin: 10px 0 0 0;">Tenemos la solución perfecta para vos.</p>
+        </div>
+
+        <p><strong>¿Por qué RED ATLAS es tu mejor opción?</strong></p>
+
+        <ul class="feature-list">
+          <li><strong>Base de datos completa:</strong> Miles de propiedades verificadas en toda Puerto Rico</li>
+          <li><strong>Búsqueda inteligente:</strong> Filtros avanzados por ubicación, precio y características</li>
+          <li><strong>Análisis de mercado:</strong> Precios actualizados y tendencias en tiempo real</li>
+          <li><strong>Conectividad directa:</strong> Comunicación inmediata con agentes certificados</li>
+          <li><strong>Asesoría especializada:</strong> Expertos en el mercado puertorriqueño</li>
+        </ul>
+
+        <p>
+          Desde el histórico <strong>Viejo San Juan</strong> hasta las paradisíacas playas de <strong>Dorado</strong>, 
+          te ayudamos a encontrar la propiedad que se adapte perfectamente a tu estilo de vida y presupuesto.
+        </p>
+
+        <div style="text-align: center; margin: 25px 0;">
+          <a href="https://atlas.red" class="cta-button">¡Explorá Propiedades Ahora!</a>
+        </div>
+
+        <p>
+          <strong>Herramientas incluidas:</strong><br/>
+          📍 Mapas interactivos • 🔔 Alertas personalizadas • 📊 Comparador de precios • 💰 Calculadora hipotecaria
+        </p>
+
+        <p style="font-style: italic; color: #666; border-top: 1px solid #eee; padding-top: 15px; margin-top: 20px;">
+          Únete a miles de puertorriqueños que ya encontraron su hogar ideal con <strong>RED ATLAS</strong>.
+        </p>
+
+        <p>
+          Saludos cordiales,<br/>
+          <strong>El equipo de RED ATLAS</strong>
+        </p>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="footer">
+        <p style="font-size: 15px">Seguinos en nuestras redes:</p>
+        <div class="social-icons">
+          <!-- YouTube SVG -->
+          <a href="https://www.youtube.com/@redatlas">
+            <img src="cid:icon-youtube" width="16" alt="YouTube" />
+          </a>
+
+          <!-- LinkedIn SVG -->
+          <a href="https://www.linkedin.com/company/redatlaslatam/">
+            <img
+              src="cid:icon-linkedin"
+              width="16"
+              alt="LinkedIn"
+            />
+          </a>
+
+          <!-- Instagram SVG -->
+          <a href="https://www.instagram.com/redatlaspr">
+            <img
+              src="cid:icon-instagram"
+              width="16"
+              alt="Instagram"
+            />
+          </a>
+        </div>
+        <div style="border-top: 1px solid #ccc; width: 60%; margin: 16px auto;"></div>
+       
+          <img
+              src="cid:icon-email"
+              width="12"
+              alt="Email"
+            />
+          <a href="mailto:info@atlas.red" style="color: inherit;"
+            >info@atlas.red</a><br/><br/>
+           <a href="https://www.google.com.ar/maps/place/Forward+Center/@18.3229133,-66.1355608,11.75z/data=!4m6!3m5!1s0x8c03691d262be73b:0xbdbaf1dc4b18a844!8m2!3d18.3893623!4d-66.0691193!16s%2Fg%2F11svpn0d6p?hl=es&entry=ttu&g_ep=EgoyMDI1MDYxNy4wIKXMDSoASAFQAw%3D%3D" style="margin-top: 10px; font-size: 12px; color:inherit">
+           <img
+              src="cid:icon-pin"
+              width="16"
+              alt="Ubicacion"
+            /> Forward Center, PR-21 Int PR 18, San Juan, 00907, Puerto Rico</a><br />
+        </p>
+        <small>© 2025 RED ATLAS. Todos los derechos reservados.</small>
+      </div>
+    </div>
+  </body>
+</html> 
